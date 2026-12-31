@@ -1,16 +1,50 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Opli-prog12/Opli-prog12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hey there! 
 
-Here are some ideas to get you started:
+### *Small lessons. Big moves.* ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm learning and building interactive web projects—starting with **Chessy**, a learning platform where curious minds can practice **Chess**, **Coding**, and **Math** through short puzzles and quests.
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 **What I'm Working On**
+
+* ♞ **Chessy** — A learning dashboard with course paths, streaks 🔥, emeralds 💎, a leaderboard 🏆, a shop 🛍️, and customizable avatars 👤.
+* 🐍 **Python Scripts & Tools** — Local development servers, puzzle/data helpers, and logic experiments.
+* 🎨 **UI & Design** — Experimenting with layouts, color themes, and custom graphics.
+* 🧠 **Problem Solving** — Combining chess tactics, programming logic, and math puzzles.
+
+---
+
+## 🛠️ **Tools & Tech I Use**
+
+* 💻 **Editor:** VS Code
+* 🌐 **Web:** HTML5, CSS3, Vanilla JavaScript
+* 🐍 **Programming:** Python
+* 🎨 **Graphics:** Photopea & custom logos
+
+---
+
+## 🎯 **Goals Ahead**
+
+* ♟️ Add interactive chessboards and tactical puzzles
+* 🧑‍💻 Build hands-on coding challenges inside lessons
+* 🔌 Connect Python scripts or a backend for extra features
+* 📈 Keep leveling up my coding skills one project at a time
+
+---
+
+<div align="center">
+
+### Thanks for stopping by! ⭐
+
+</div>
+
