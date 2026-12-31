@@ -28,7 +28,7 @@ I'm learning and building interactive web projects—starting with **Chessy**, a
 
 * 💻 **Editor:** VS Code
 * 🌐 **Web:** HTML5, CSS3, Vanilla JavaScript
-* 🐍 **Programming:** Python
+* 🐍 **Programming:** Python, Dart, Flutter
 * 🎨 **Graphics:** Photopea & custom logos
 
 ---
