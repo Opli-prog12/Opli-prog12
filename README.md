@@ -1,18 +1,16 @@
 <div align="center">
 
-# 👋 Hey there! 
+# 🏃 Hey there!
 
-### *Small lessons. Big moves.* ✨
+### *Small sessions. Big progress.* ✨
 
-I'm learning and building interactive web projects—starting with **Chessy**, a learning platform where curious Minds can practice **Chess**, **Coding**, and **Math** through short puzzles and quests.
+I'm learning and building **Sportty**—a sports tracker where you can log workouts, track minutes, and keep steady habits.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 </div>
 
@@ -20,28 +18,28 @@ I'm learning and building interactive web projects—starting with **Chessy**, a
 
 ## 🚀 **What I'm Working On**
 
-* ♞ **Chessy** — A learning Dashboard with course paths, streaks 🔥, emeralds 💎, a Leaderboard 🏆, a shop 🛍️, and customizable avatars 👤.
-* 🐍 **Python Scripts & Tools** — Local development servers, puzzle/data helpers, and Logic experiments.
-* 🎨 **UI & Design** — Experimenting with layouts, color themes, and custom graphics.
-* 🧠 **Problem Solving** — Combining chess tactics, programming logic, and math puzzles.
+- 🏃 **Workout Logging** — Add activities, durations, and notes with quick session entries.
+- 📊 **Progress Summary** — View total sessions, total minutes, and recent activity at a glance.
+- 📱 **Mobile & Web Views** — Exploring React Native / Expo alongside clean web layouts.
+- 🎨 **UI & Design** — Experimenting with clear layouts, readable cards, and custom graphics.
 
 ---
 
 ## 🛠️ **Tools & Tech I Use**
 
-* 💻 **Editor:** VS Code
-* 🌐 **Web:** HTML5, CSS3, Vanilla javascript
-* 🎨 **Graphics:** Photopea & custom logos
+- 💻 **Editor:** VS Code
+- 📱 **Mobile:** React Native & Expo
+- 🌐 **Web:** HTML5, CSS3, JavaScript / TypeScript
+- 🎨 **Graphics:** Photopea & custom logos
 
 ---
 
-
 ## 🎯 **Goals Ahead**
 
-* ♟️ Add interactive chessboards and tactical puzzles
-* 🧑‍💻 Build hands-on coding challenges inside Lessons
-* 🔌 Connect Python Scripts or a backend for extra features
-* 📈 Keep leveling up my coding skills one project at a time
+- 📋 Add filtering and editing for logged workouts
+- 📈 Build weekly or monthly activity summaries
+- 💾 Save workout history reliably across reloads
+- 🚀 Keep improving the app step by step
 
 ---
 
