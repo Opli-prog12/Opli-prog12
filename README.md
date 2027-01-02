@@ -4,7 +4,7 @@
 
 ### *Small sessions. Big progress.* ✨
 
-I'm learning and building **Sportty**—a sports tracker where you can log workouts, track minutes, and keep steady habits.
+I'm learning and building **Loopy**—a sports tracker where you can log workouts, track minutes, and keep steady habits.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
